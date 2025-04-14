@@ -7,7 +7,7 @@
 v1.0
 
 ## 3. Prepared By  
-Shrutika Bhosale
+- 
 
 ## 4. Reviewed By  
  - 
@@ -36,8 +36,13 @@ To validate that all gameplay features work as expected and ensure a smooth user
 
 ## 9. Test Types  
 - Functional Testing  
-- UI Testing  
-- End-to-End Testing  
+- UI/UX Testing  
+- End-to-End Testing 
+- Data integrity testing
+- performance testing
+- security testing
+- edge cases/ negative testing
+- integration testing 
 
 ## 10. Test Strategy  
 Manual and automated testing using:
